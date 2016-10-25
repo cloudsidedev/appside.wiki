@@ -1,1 +1,1 @@
-Welcome to the appflow wiki!
+Welcome to the AppFlow wiki!
