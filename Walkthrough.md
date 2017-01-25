@@ -45,8 +45,8 @@ In case you did not initialize the VM during the installation process, or you wa
 to initialize a new VM, these are simple steps:
 
 ```
-% appflow vagrant
-% appflow vm up atlantis
+% appflow init-vm
+% appflow vagrant up atlantis
 
 ```
 This will initialize the default VM (Ubuntu 14.04)
@@ -54,8 +54,8 @@ In case you prefer CentOS/RHEL (Experimental for now)
 
 
 ```
-% appflow vagrant-centos
-% appflow vm up atlantis-centos
+% appflow init-vm
+% appflow vagrant up atlantis-centos
 
 ```
 
